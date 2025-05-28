@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sintomas do TDAH</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f0f4f8;
+      color: #333;
+    }
+    header {
+      background-color: #4a90e2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    main {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+      color: #4a90e2;
+    }
+    ul {
+      line-height: 1.6;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #e6e6e6;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sintomas do TDAH</h1>
+    <p>Entenda os sinais do Transtorno de Déficit de Atenção e Hiperatividade</p>
+  </header>
+  <main>
+    <section>
+      <h2>O que é TDAH?</h2>
+      <p>
+        O TDAH (Transtorno de Déficit de Atenção e Hiperatividade) é um transtorno neurobiológico
+        que afeta crianças, adolescentes e adultos. Ele é caracterizado por sintomas como
+        desatenção, hiperatividade e impulsividade.
+      </p>
+    </section>
+
+    <section>
+      <h2>Sintomas comuns</h2>
+      <ul>
+        <li>Dificuldade de concentração e foco</li>
+        <li>Esquecimento frequente de compromissos e tarefas</li>
+        <li>Impulsividade — agir sem pensar nas consequências</li>
+        <li>Agitação física constante (mexer mãos/pés, levantar-se com frequência)</li>
+        <li>Dificuldade em seguir instruções ou concluir tarefas</li>
+        <li>Interrupção constante de conversas</li>
+        <li>Desorganização no cotidiano</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Quando procurar ajuda?</h2>
+      <p>
+        Se os sintomas estão prejudicando o desempenho escolar, profissional ou os relacionamentos,
+        é importante procurar um psicólogo, neurologista ou psiquiatra para uma avaliação completa.
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Informativo sobre TDAH</p>
+  </footer>
+</body>
+</html>
