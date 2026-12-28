@@ -76,7 +76,7 @@
     </section>
   </main>
   <footer>
-    <p>&copy; 2025 Informativo sobre TDAH</p>
+    <p>&copy; 2026 Informativo sobre TDAH</p>
   </footer>
 </body>
 </html>
